@@ -3,3 +3,4 @@ packages:
   - 'examples/*'
   # Own lockfile: Flue's dependency tree re-resolves shared provider peers across the workspace.
   - '!examples/flue-sandbox'
+trustLockfile: true
